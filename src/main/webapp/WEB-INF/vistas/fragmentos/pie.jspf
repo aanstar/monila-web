@@ -1,0 +1,6 @@
+</main>
+<footer class="pie">
+    <p>&copy; <%= java.time.Year.now() %> MONILA &middot; Cafetería. Proyecto académico SENA.</p>
+</footer>
+</body>
+</html>
